@@ -1,4 +1,4 @@
-# Agenda
+# agenda
 
 - Opening (1 hour)
 - Orca Synth Ice Breaker (15 min)
