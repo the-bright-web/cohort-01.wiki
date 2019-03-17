@@ -2,8 +2,8 @@
 
 - Opening (1 hour)
 - Orca Synth Ice Breaker (15 min)
-- Representing & Transmitting Information (1 hour)
-  - Number Systems: Binary, Hexadecimal
+- Number Systems & Digital Data (1 hour)
 - Break (30 min)
-- Intro to Databases (45 min)
+- Intro to Databases (30 min)
 - Database Brainstorm (30 min)
+- Wrap Up (15 min)
