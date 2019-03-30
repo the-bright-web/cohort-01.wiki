@@ -8,4 +8,8 @@
 - Break / Binary Bracelets (30 min)
 - Intro to Relational Databases (30 min)
 - Database Brainstorm (30 min)
+  - [Schema designer](https://ondras.zarovi.cz/sql/demo/)
 - Wrap Up (15 min)
+
+# homework
+- Practice writing SQL statements: [Lessons 1-7](http://sql-by-repetition.herokuapp.com/)
