@@ -29,7 +29,7 @@ _Code readability vs. efficiency_
 
 ## TRY THIS:
 * Open [https://goplay.space](https://goplay.space) to start writing Go!
-* Print "hello world!"
+* Print "hello world"
 * Print `7 + 5`
 * Print `"7" + "5"`
 
