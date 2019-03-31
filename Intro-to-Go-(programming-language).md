@@ -39,11 +39,11 @@ _Code readability vs. efficiency_
 # 2. Variables
 ### A variable is a placeholder for a piece of information that can change over time. It's actually a reference to a specific location in memory where the value is stored/updated.
 
+#### CREATING a variable:
 ![](https://s3.amazonaws.com/stufff/go-var-create-600.png)
 
+#### UPDATING a variable:
 ![](https://s3.amazonaws.com/stufff/go-var-update1-600.png)
-
-![](https://s3.amazonaws.com/stufff/go-var.png)
 
 ## TRY THIS:
 * Create a variable called `score` that gets the value 0
