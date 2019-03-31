@@ -1,9 +1,9 @@
 # Table of Contents
-* [_Why Go?_](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#why-go)
-1. [Data types](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#1-data-types)
-2. [Variables](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#2-variables)
-3. [Boolean expressions](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#3-boolean-expressions)
-4. [If statements](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#4-if-statements)
+* [_Why Go?_](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#why-go)
+1. [Data types](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#1-data-types)
+2. [Variables](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#2-variables)
+3. [Boolean expressions](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#3-boolean-expressions)
+4. [If statements](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#4-if-statements)
 
 ![](https://cdn-images-1.medium.com/max/1600/1*vHUiXvBE0p0fLRwFHZuAYw.gif)
 [Source: [DeviantArt](https://www.deviantart.com/kirael-art/art/Go-lang-Mascot-458285682)]
