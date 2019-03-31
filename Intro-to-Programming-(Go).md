@@ -24,7 +24,8 @@ _Code readability vs. efficiency_
 ***
 ***
 
-## Video: [Ladders to the Moon - Ramsey Nasser @ Eyeo 2015](https://vimeo.com/134734733) (3:15 - 13:12)
+## Video: [Ladders to the Moon](https://vimeo.com/134734733) (3:15 - 13:12)
+_Talk by Ramsey Nasser @ Eyeo 2015_
 
 ***
 ***
