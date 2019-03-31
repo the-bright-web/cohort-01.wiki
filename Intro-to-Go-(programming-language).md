@@ -68,3 +68,13 @@ _Code readability vs. efficiency_
 ***
 
 # 4. If statements
+
+### Let's write a program that tells us whether a number is odd or even.
+
+### In order to do this, we'll need the modulo operator (%)
+* `num % 2` returns the **remainder** after dividing `num` by `2`
+* If it returns `0`, we know `num` is an even number
+
+### Possible solutions:
+* [Using "if" only](https://goplay.space/#3uAnjjPOTjz)
+* [Using "if" & "else"](https://goplay.space/#YvjdIc4zQ8n)
