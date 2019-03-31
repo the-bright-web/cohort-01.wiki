@@ -46,6 +46,7 @@ _Talk by Ramsey Nasser @ Eyeo 2015_
 [[View complete solution](https://goplay.space/#lgUAvEWbIj9)]
 
 ***
+***
 
 # 2. Variables
 ### A variable is a placeholder for a piece of information that can change over time. It's actually a reference to a specific location in memory where the value is stored/updated.
@@ -71,10 +72,12 @@ _Talk by Ramsey Nasser @ Eyeo 2015_
 [[View complete solution](https://goplay.space/#YvjdIc4zQ8n)]
 
 ***
+***
 
 # 3. Boolean expressions
 * [Worksheet](https://docs.google.com/document/d/1jc3oNeB2Y19Y1fz9rQJ10JavfBnXfgHeXTxlU-w_YIk/edit?usp=sharing)
 
+***
 ***
 
 # 4. If statements
