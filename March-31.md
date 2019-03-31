@@ -1,7 +1,7 @@
 # Agenda & Links
 
 - Opening (11 - 11:45)
-- [Intro to Go language](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)) (11:45 - 1)
+- [Intro to Go](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)) (11:45 - 1)
 - Break (1 - 1:30)
 - Fizz Buzz (1:30 - 2:30)
   - [Intro video](https://www.youtube.com/watch?v=QPZ0pIK_wsc)
