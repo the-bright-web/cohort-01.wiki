@@ -1,4 +1,4 @@
-Welcome to the cohort-01 wiki!
+Welcome to the class wiki!
 
 Find agendas, links, and homework for each session:
 * [March 17](https://github.com/the-bright-web/cohort-01/wiki/March-17)
