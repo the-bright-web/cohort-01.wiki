@@ -29,6 +29,8 @@ _Code readability vs. efficiency_
 
 ## TRY THIS:
 * Open [https://goplay.space](https://goplay.space) to start writing Go!
+  * Ephemeral "play space"
+  * Customize settings
 * Print "hello world"
 * Print `7 + 5`
 * Print `"7" + "5"`
