@@ -39,11 +39,15 @@ _Code readability vs. efficiency_
 # 2. Variables
 ### A variable is a placeholder for a piece of information that can change over time. It's actually a reference to a specific location in memory where the value is stored/updated.
 
-#### CREATING a variable:
+* CREATING A VARIABLE:
+
 ![](https://s3.amazonaws.com/stufff/go-var-create-600.png)
 
-#### UPDATING a variable:
+* UPDATING A VARIABLE:
+
 ![](https://s3.amazonaws.com/stufff/go-var-update1-600.png)
+
+### Instead of reading `=` as "equals", we read it as "gets the value"
 
 ## TRY THIS:
 * Create a variable called `score` that gets the value 0
@@ -55,6 +59,7 @@ _Code readability vs. efficiency_
 
 [[View complete solution](https://goplay.space/#YvjdIc4zQ8n)]
 
+***
+
 # 3. Boolean expressions
 * [Worksheet](https://docs.google.com/document/d/1jc3oNeB2Y19Y1fz9rQJ10JavfBnXfgHeXTxlU-w_YIk/edit?usp=sharing)
-* [https://goplay.space](https://goplay.space)
