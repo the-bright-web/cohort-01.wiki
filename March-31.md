@@ -1,4 +1,4 @@
-# agenda
+# Agenda & Links
 
 - Opening (11 - 11:45)
 - [Intro to Go language](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)) (11:45 - 1)
@@ -11,5 +11,5 @@
   - [Solution 3](https://goplay.space/#hKkcbSDFmWk)
 - Wrap Up (2:30 - 3)
 
-# homework
+# Homework
 TBD
