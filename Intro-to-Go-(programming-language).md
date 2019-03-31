@@ -25,7 +25,7 @@ _Code readability vs. efficiency_
 # 1. Data types
 ### All values in a programming language have a "type" - such as an *integer*, *Boolean*, or *string* - that dictates how the computer will interpret it. For example `7 + 5` is interpreted differently from `"7" + "5"`
 ![](https://s3.amazonaws.com/stufff/primitive.png)
-### Primitive data types are the basic building blocks of data. They are universal across all programming languages, for the most part.
+### Primitive data types are the basic building blocks of data. They are universal across all programming languages (for the most part).
 
 ## TRY THIS:
 * Open [https://goplay.space](https://goplay.space) to start writing Go!
