@@ -5,7 +5,6 @@
 - Break (1 - 1:30)
 - Fizz Buzz (1:30 - 2:30)
   - [Intro video](https://www.youtube.com/watch?v=QPZ0pIK_wsc)
-  - Play IRL
   - [Solution 1](https://goplay.space/#QDyEdRmMlRC)
   - [Solution 2](https://goplay.space/#kcFPOK-azGP)
   - [Solution 3](https://goplay.space/#hKkcbSDFmWk)
