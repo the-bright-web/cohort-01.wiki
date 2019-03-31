@@ -1,4 +1,4 @@
-# Table of Contents
+# ° . Table of Contents . °
 * [_Why Go?_](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#why-go)
 * [_Ladders to the Moon_](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#video-ladders-to-the-moon---ramsey-nasser--eyeo-2015-315---1312)
 1. [Data types](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#1-data-types)
