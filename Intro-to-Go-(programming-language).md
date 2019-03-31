@@ -26,18 +26,33 @@ _Code readability vs. efficiency_
 ![](https://s3.amazonaws.com/stufff/primitive.png)
 ### Primitive data types are the basic building blocks of data. They are universal across all programming languages, for the most part.
 
-## TRY THIS!
+## TRY THIS:
 * Open [https://goplay.space](https://goplay.space) to start writing Go!
 * Print "hello world!"
 * Print `7 + 5`
 * Print `"7" + "5"`
 
-[[View solution](https://goplay.space/#lgUAvEWbIj9)]
+[[View complete solution](https://goplay.space/#lgUAvEWbIj9)]
 
 ***
 
 # 2. Variables
-### A variable is a placeholder for a piece of information that can change.
+### A variable is a placeholder for a piece of information that can change over time. It's actually a reference to a specific location in memory where the value is stored/updated.
+
+![](https://s3.amazonaws.com/stufff/go-var-create.png)
+![](https://s3.amazonaws.com/stufff/go-var-update.png)
+
+![](https://s3.amazonaws.com/stufff/go-var.png)
+
+## TRY THIS:
+* Create a variable called `score` that gets the value 0
+* Print the value of `score`
+* Update `score` to get its *current value* + 5
+* Print the value of `score` again
+* Update `score` to get its *current value* - 2
+* Print the value of `score` again
+
+[[View complete solution](https://goplay.space/#YvjdIc4zQ8n)]
 
 # 3. Boolean expressions
 * [Worksheet](https://docs.google.com/document/d/1jc3oNeB2Y19Y1fz9rQJ10JavfBnXfgHeXTxlU-w_YIk/edit?usp=sharing)
