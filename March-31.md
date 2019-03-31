@@ -1,11 +1,15 @@
 # agenda
 
-- Opening (30 min)
-- Data types & Boolean expressions (1 hour)
-- Writing SQL, continued (1 hour)
-- Workshop schema, continued (1 hour)
-  - [Schema designer](https://ondras.zarovi.cz/sql/demo/)
-- Wrap Up (30 min)
+- Opening (11 - 11:45)
+- [Intro to Go language](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)) (11:45 - 1)
+- Break (1 - 1:30)
+- Fizz Buzz (1:30 - 2:30)
+  - [Intro video](https://www.youtube.com/watch?v=QPZ0pIK_wsc)
+  - Play IRL
+  - [Solution 1](https://goplay.space/#QDyEdRmMlRC)
+  - [Solution 2](https://goplay.space/#kcFPOK-azGP)
+  - [Solution 3](https://goplay.space/#hKkcbSDFmWk)
+- Wrap Up (2:30 - 3)
 
 # homework
 TBD
