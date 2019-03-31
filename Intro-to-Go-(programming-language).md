@@ -3,6 +3,7 @@
 1. [Data types](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#1-data-types)
 2. [Variables](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#2-variables)
 3. [Boolean expressions](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#3-boolean-expressions)
+4. [If statements](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Go-(programming-language)#4-if-statements)
 
 ![](https://cdn-images-1.medium.com/max/1600/1*vHUiXvBE0p0fLRwFHZuAYw.gif)
 [Source: [DeviantArt](https://www.deviantart.com/kirael-art/art/Go-lang-Mascot-458285682)]
@@ -63,3 +64,7 @@ _Code readability vs. efficiency_
 
 # 3. Boolean expressions
 * [Worksheet](https://docs.google.com/document/d/1jc3oNeB2Y19Y1fz9rQJ10JavfBnXfgHeXTxlU-w_YIk/edit?usp=sharing)
+
+***
+
+# 4. If statements
