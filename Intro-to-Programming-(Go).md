@@ -22,6 +22,10 @@ _Code readability vs. efficiency_
 
 ***
 
+## Video: [Ladders to the Moon - Ramsey Nasser @ Eyeo 2015](https://vimeo.com/134734733) (3:15 - 13:12)
+
+***
+
 # 1. Data types
 ### All values in a programming language have a "type" - such as an *integer*, *Boolean*, or *string* - that dictates how the computer will interpret it. For example `7 + 5` is interpreted differently from `"7" + "5"`
 ![](https://s3.amazonaws.com/stufff/primitive.png)
