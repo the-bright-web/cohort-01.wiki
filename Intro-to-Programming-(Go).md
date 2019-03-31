@@ -1,5 +1,6 @@
 # Table of Contents
 * [_Why Go?_](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#why-go)
+* [_Ladders to the Moon_](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#video-ladders-to-the-moon---ramsey-nasser--eyeo-2015-315---1312)
 1. [Data types](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#1-data-types)
 2. [Variables](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#2-variables)
 3. [Boolean expressions](https://github.com/the-bright-web/cohort-01/wiki/Intro-to-Programming-(Go)#3-boolean-expressions)
@@ -21,9 +22,11 @@ _Code readability vs. efficiency_
 > Source: [Keval Patel, "Why should you learn Go?"](https://medium.com/@kevalpatel2106/why-should-you-learn-go-f607681fad65) (click to read more)
 
 ***
+***
 
-# Video: [Ladders to the Moon - Ramsey Nasser @ Eyeo 2015](https://vimeo.com/134734733) (3:15 - 13:12)
+## Video: [Ladders to the Moon - Ramsey Nasser @ Eyeo 2015](https://vimeo.com/134734733) (3:15 - 13:12)
 
+***
 ***
 
 # 1. Data types
