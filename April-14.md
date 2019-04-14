@@ -1,5 +1,6 @@
 # Fizz Buzz!
 - [Intro video](https://www.youtube.com/watch?v=QPZ0pIK_wsc)
+- [Finished code](https://repl.it/@eemshi/fizzbuzz)
 
 ## For loop
 ```
@@ -29,7 +30,3 @@ In Go (and most programming languages), we use the percent sign for modulo: `%`
 `24 % 5 == 4`
 
 It’s great for answering the question: is `x` divisible by `y`???
-
----
-
-[Finished code](https://repl.it/@eemshi/fizzbuzz)
