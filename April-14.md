@@ -49,6 +49,5 @@ It’s great for answering the question: is `x` divisible by `y`???
 ---
 
 ## Scalability
-> the capacity to be changed in size or scale.
-
-> the ability of a computing process to be used or produced in a range of capabilities.
+### * the capacity to be changed in size or scale.
+### * the ability of a computing process to be used or produced in a range of capabilities.
