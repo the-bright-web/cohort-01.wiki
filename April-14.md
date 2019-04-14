@@ -48,6 +48,41 @@ It’s great for answering the question: is `x` divisible by `y`???
 
 ---
 
+## If statements
+
+### if
+```
+if x % 2 == 0 {
+  fmt.Println(x, "is even")
+}
+```
+
+### if / else
+```
+if x % 2 == 0 {
+  fmt.Println(x, "is even")
+} else {
+  fmt.Println(x, "is odd")
+}
+```
+
+If the condition is *true*, the else case is ignored.
+
+### if / else if / else
+```
+if age < 13 {
+  fmt.Println("You can see a G rated movie")
+} else if age < 18 {
+  fmt.Println("You can see a PG-13 rated movie")
+} else {
+  fmt.Println("You can see an R rated movie")
+}
+```
+
+If the first condition is *true*, the rest is ignored. Therefore, the most **specific** condition should come first!
+
+---
+
 ## Scalability
 ### * *the capacity to be changed in size or scale.*
 ### * *the ability of a computing process to be used or produced in a range of capabilities.*
