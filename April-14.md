@@ -2,6 +2,19 @@
 - [Intro video](https://www.youtube.com/watch?v=QPZ0pIK_wsc)
 - [Finished code](https://repl.it/@eemshi/fizzbuzz)
 
+---
+
+## Getting started
+1. Go to [https://repl.it/](https://repl.it/)
+2. Click `+ new repl` at the top
+3. Choose "Go" for the language
+4. Rename it (at the top) to "Fizzbuzz"
+5. In the left menu, make a new file called `count.go`
+6. Copy-paste the contents of `main.go` into `count.go`
+7. In `count.go`, rename `func main()` --> `func count()`
+
+---
+
 ## For loop
 ```
 // prints numbers from 0 to 100
@@ -18,6 +31,8 @@ It combines the following into a single statement:
 - a boolean condition that determines if the loop will run again (`i < 101`)
 - an update to the variable after each run (`i++` means increase `i` by `1`)
 - the code to repeat, inside `{ }`
+
+---
 
 ## Modulo operator (aka MOD or %)
 
