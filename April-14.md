@@ -52,4 +52,4 @@ It’s great for answering the question: is `x` divisible by `y`???
 ### * *the capacity to be changed in size or scale.*
 ### * *the ability of a computing process to be used or produced in a range of capabilities.*
 
-How can we optimize the Fizzbuzz code to easily be able to incorporate additional rules? ie. multiples of 7, 9, etc.
+How can we optimize the Fizzbuzz code so we can easily incorporate additional rules? ie. multiples of 7, 9, etc.
