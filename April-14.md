@@ -45,3 +45,9 @@ In Go (and most programming languages), we use the percent sign for modulo: `%`
 `24 % 5 == 4`
 
 It’s great for answering the question: is `x` divisible by `y`???
+
+---
+
+## Scalability
+> the capacity to be changed in size or scale.
+> the ability of a computing process to be used or produced in a range of capabilities.
